@@ -1,23 +1,4 @@
 # horix-confidentialite
-
-  :root { color-scheme: light; --ink:#172033; --muted:#5d687b; --blue:#2563eb; --line:#e5eaf2; --bg:#f5f7fb; }
-    * { box-sizing:border-box; }
-    body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.7 system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif; }
-    header { background:#102344; color:white; padding:52px 20px 42px; }
-    .wrap { width:min(900px, calc(100% - 32px)); margin:auto; }
-    .brand { display:inline-block; font-weight:800; letter-spacing:.08em; color:#bcd3ff; font-size:14px; }
-    h1 { font-size:clamp(30px,5vw,44px); line-height:1.15; margin:12px 0; }
-    header p { color:#d7e2f4; margin:0; }
-    main { background:white; width:min(900px, calc(100% - 32px)); margin:28px auto; padding:clamp(22px,5vw,48px); border:1px solid var(--line); border-radius:18px; box-shadow:0 12px 34px rgba(16,35,68,.06); }
-    h2 { font-size:21px; margin:34px 0 8px; line-height:1.3; }
-    h2:first-child { margin-top:0; }
-    p, li { color:#344054; }
-    a { color:var(--blue); }
-    .updated { color:var(--muted); font-size:14px; margin-top:16px; }
-    .contact { background:#f3f7ff; border:1px solid #dce8ff; padding:18px 20px; border-radius:12px; }
-    footer { text-align:center; color:var(--muted); font-size:13px; padding:0 16px 34px; }
-  </style>
-</head>
 <body>
   <header>
     <div class="wrap">
