@@ -1,12 +1,6 @@
 # horix-confidentialite
-<html lang="fr">
-<main>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Politique de confidentialité de l'application Horix.">
-  <title>Politique de confidentialité – Horix</title>
-  <style>
-    :root { color-scheme: light; --ink:#172033; --muted:#5d687b; --blue:#2563eb; --line:#e5eaf2; --bg:#f5f7fb; }
+
+  :root { color-scheme: light; --ink:#172033; --muted:#5d687b; --blue:#2563eb; --line:#e5eaf2; --bg:#f5f7fb; }
     * { box-sizing:border-box; }
     body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.7 system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif; }
     header { background:#102344; color:white; padding:52px 20px 42px; }
