@@ -1,5 +1,4 @@
 # horix-confidentialite
-<!doctype html>
 <html lang="fr">
 <main>
   <meta charset="utf-8">
