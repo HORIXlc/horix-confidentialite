@@ -1,9 +1,5 @@
 # horix-confidentialite
-<body>
-  <header>
-    <div class="wrap">
-      <div class="brand">HORIX</div>
-      <h1>Politique de confidentialité</h1>
+   <h1>Politique de confidentialité</h1>
       <p>Comment Horix collecte, utilise et protège vos données personnelles.</p>
       <div class="updated">Dernière mise à jour : 7 décembre 2026</div>
     </div>
